@@ -1,6 +1,6 @@
 # Synchron, asynchron, mit Rauschen – Streamlit-Demo
 
-App-Adresse (noch nicht deployt): `sebastianhanisch-synchron-asynchron-demo`. Quelltext: `github.com/sebastianhanisch-net/synchron-asynchron-demo`.
+**[→ Demo live ausprobieren](https://sebastianhanisch-synchron-asynchron-demo.streamlit.app/)**. Quelltext: `github.com/sebastianhanisch-net/synchron-asynchron-demo`.
 
 Stück der Reihe **„zellularautomaten“** („Konzepte“) für die Website „Sebastian Hanisch – Operations Research und Machine Learning“. Es zeigt, dass der **synchrone Takt** (alle Zellen schalten gleichzeitig) bei Zellularautomaten ein Sonderfall ist, und misst, was sich ändert, wenn man den Takt ändert oder Rauschen zulässt. Vehikel sind Conways Spiel des Lebens („Life“) auf dem Torus, symmetrische Schwellennetze (Satz von Goles) und die Dichteklassifikation auf einem Ring. Zu Life und seinem Zustandsgraphen gehört die Demo `lebensspiel-demo`, zu Regel 184 `elementare-regeln-demo`; beide werden hier nur beim Namen genannt, nichts wird von dort übernommen.
 
